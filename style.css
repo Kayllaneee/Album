@@ -1,0 +1,98 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #dbc5ff;
+  text-align: center;
+}
+
+header {
+  background: #8457ff;
+  color: white;
+  padding: 20px;
+}
+
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 15px;
+  padding: 20px;
+}
+
+.galeria img {
+  width: 100%;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.galeria img:hover {
+  transform: scale(1.05);
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.85);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.modal-box {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  max-width: 90vw;
+  max-height: 85vh;
+  padding: 8px; /* pequena folga para o X */
+}
+
+.modal-conteudo {
+  max-width: 90vw;   /* limita a largura à tela */
+  max-height: 80vh;  /* limita a altura à tela */
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+
+/* Botão fechar - sempre visível no canto superior direito da modal-box */
+.fechar {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(0,0,0,0.55);
+  color: #fff;
+  border: 1px solid rgba(255,255,255,0.12);
+  font-size: 22px;
+  line-height: 1;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  z-index: 1100;
+}
+
+/* hover / foco para acessibilidade */
+.fechar:hover,
+.fechar:focus {
+  background: rgba(0,0,0,0.75);
+  outline: none;
+  transform: scale(1.03);
+}
+
+/* legenda */
+#legenda {
+  margin-top: 10px;
+  color: #ddd;
+  text-align: center;
+}
+
+
+
